@@ -31,7 +31,7 @@ public class ProcessTest {
 		//1.获取流程定义查询对象query
 		ProcessDefinitionQuery query = repositoryService.createProcessDefinitionQuery();
 		//2.添加查询的条件
-		query.processDefinitionTenantId("传智播客");
+		query.processDefinitionTenantId("心飞");
 		//3.查询
 		List<ProcessDefinition> list = query.latestVersion().list();
 		System.out.println(list.size());
