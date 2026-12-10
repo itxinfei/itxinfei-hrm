@@ -49,7 +49,7 @@ export default {
       boxHeight: "",
       baseData: {
         upUrl: "/api/sys/user/import",
-        fileUrl: "http://research.itcast.cn/files/saas-hrm/添加员工模板.xlsx"
+        fileUrl: "http://添加员工模板.xlsx"
       }
     };
   },
@@ -64,14 +64,14 @@ export default {
     if (queryName == "员工") {
       this.baseData.upUrl = "/api/sys/user/import";
       this.baseData.fileUrl =
-        "http://research.itcast.cn/files/saas-hrm/添加员工模板.xlsx";
+        "http://添加员工模板.xlsx";
     } else if (queryName == "考勤") {
       this.baseData.upUrl = "/api/attendances/import";
       this.baseData.fileUrl =
-        "http://research.itcast.cn/files/saas-hrm/添加员工模板.xlsx";
+        "http://添加员工模板.xlsx";
     } else if (queryName == "社保") {
       this.baseData.upUrl = "/api/social_securitys/import"
-      this.baseData.fileUrl = "http://research.itcast.cn/files/saas-hrm/social-security-templete.xlsx"
+      this.baseData.fileUrl = "http://"
     }
   },
   // 组件更新

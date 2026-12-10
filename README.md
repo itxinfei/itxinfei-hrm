@@ -1,4 +1,4 @@
-## SaaS-HRM
+## 心飞人力（SaaS-HRM）
 
 <p align="center">
   <a href="https://gitee.com/itxinfei">
@@ -24,7 +24,6 @@
 
 #### 一、演示地址
 
-http://ihrm-java.itheima.net/#/login
 
 #### 二、项目介绍
 
