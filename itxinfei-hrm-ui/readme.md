@@ -26,7 +26,7 @@ module.exports = {
     assetsPublicPath: '',
     proxyTable: {
       '/api': {
-        target: 'https://mock.boxuegu.com/mock/29',
+        target: 'https://mock.itxinfei.com/mock/29',
         changeOrigin: true,
         pathRewrite: {
           '^/api': ''
@@ -63,7 +63,7 @@ npm start
   http://
 
 - API 接口设计与 Mock
-  https://mock.boxuegu.com/project/29/interface/api
+  https://mock.itxinfei.com/project/29/interface/api
 
 - 持续集成 外网域名
   http://hrm.
@@ -73,6 +73,6 @@ npm start
 
 ---
 
-@传智研究院-研发部
+@心飞研究院-研发部
 
-江苏传智播客教育科技股份有限公司 &nbsp;版权所有 Copyright 2006-2018, All Rights Reserved
+江苏心飞播客教育科技股份有限公司 &nbsp;版权所有 Copyright 2006-2018, All Rights Reserved

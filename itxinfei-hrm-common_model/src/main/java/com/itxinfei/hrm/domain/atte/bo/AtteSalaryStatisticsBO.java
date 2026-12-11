@@ -11,7 +11,7 @@ import java.io.Serializable;
 /**
  * 考勤扣款工资统计
  *
- * @author itcast
+ * @author itxinfei
  */
 @Data
 @NoArgsConstructor

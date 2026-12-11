@@ -40,7 +40,7 @@ const user = {
       state.userId = userId
     },
     SET_AVATAR: (state, avatar) => {
-      state.avatar = avatar || 'http://or45inefq.bkt.clouddn.com/itheima-avatar.png'
+      state.avatar = avatar || 'http://or45inefq.bkt.clouddn.com/itxinfei-avatar.png'
     },
     SET_ROLES: (state, roles) => {
       state.roles = roles

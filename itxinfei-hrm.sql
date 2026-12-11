@@ -122,7 +122,7 @@ insert into `atte_archive_monthly_info`(`id`, `atte_archive_monthly_id`, `name`,
                                         `salary_standards`, `salary_adjustment_days`, `work_hour`,
                                         `salary_unofficial_days`, `salary_official_days`, `create_by`, `create_date`,
                                         `update_by`, `update_date`, `remarks`, `user_id`, `archive_date`)
-values ('1170676532790079489', 1170676532790079488, 'itcast', '9002', '13800000002', NULL, 'test1', NULL, NULL, '0',
+values ('1170676532790079489', 1170676532790079488, 'itxinfei', '9002', '13800000002', NULL, 'test1', NULL, NULL, '0',
         NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '0', NULL, NULL, '0', NULL, NULL, 0, 0, NULL, NULL, NULL,
         NULL, NULL, '0', '1', NULL, '0', '21.75', NULL, NULL, NULL, NULL, '0', NULL, NULL, NULL, NULL, NULL,
         '1063705989926227968', '201907'),
@@ -728,7 +728,7 @@ insert into `bs_user`(`id`, `mobile`, `username`, `password`, `enable_state`, `c
                       `staff_photo`, `time_of_dimission`)
 values ('1063705482939731968', '13800000001', 'cgx', '88012a09484c94fcec9e65b2377c44b9', NULL, '2018-11-17 16:08:44',
         '', '2018-11-01 08:00:00', 1, '', NULL, NULL, '2018-11-01 00:00:00', 0, '', '', '', 'saasAdmin', NULL, NULL),
-       ('1063705989926227968', '13800000002', 'itcast', 'c8b7722b1139bb9b346409e503302e82', 1, '2018-11-17 16:10:45',
+       ('1063705989926227968', '13800000002', 'itxinfei', 'c8b7722b1139bb9b346409e503302e82', 1, '2018-11-17 16:10:45',
         '1175311466846683136', '2018-11-02 08:00:00', 1, '9002', NULL, NULL, '2018-11-30 00:00:00', 0, '1', '心飞',
         '市场部', 'coAdmin', 'http://pkbivgfrm.bkt.clouddn.com/1063705989926227968?t=1545788007343',
         '2019-08-17 16:10:45'),
@@ -822,7 +822,7 @@ values ('1175310929766055936', '1', '', '总裁办', 'ZCB', NULL, '总裁办公�
        ('1175311325720936448', '1', '', '财务部', 'CWB', NULL, NULL, NULL, NULL),
        ('1175311373083017216', '1', '', '技术部', 'JSB', NULL, NULL, NULL, NULL),
        ('1175311418004013056', '1', '', '运营部', 'YYB', NULL, NULL, NULL, NULL),
-       ('1175311466846683136', '1', '', '市场部', 'SCB', 'itcast', NULL, NULL, '1063705989926227968');
+       ('1175311466846683136', '1', '', '市场部', 'SCB', 'itxinfei', NULL, NULL, '1063705989926227968');
 
 /*Table structure for table `co_transaction_record` */
 
@@ -1139,7 +1139,7 @@ values ('1', 'test1', '13000000001', '2018-03-01', '开发部', '1', '', '', '�
         NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
         NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
         NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
-       ('1063705989926227968', 'itcast', '13800000002', '2018-11-02T00:00:00.000+0000', 'test1', '1', '女',
+       ('1063705989926227968', 'itxinfei', '13800000002', '2018-11-02T00:00:00.000+0000', 'test1', '1', '女',
         '2019-07-30T16:00:00.000Z', '本科', NULL, NULL, '1234567890', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
         NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
         NULL, NULL, NULL, NULL, NULL, '123', '123', '12', '333', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
@@ -1690,7 +1690,7 @@ values ('1175967133311934464', 'process_leave', '请假', NULL, '2', '1066370498
         '{\"duration\":\"5\",\"reason\":\"没有原因\",\"holidayType\":\"1\",\"processName\":\"请假\",\"processKey\":\"process_leave\",\"startTime\":\"2019-09-15 00:00:00\",\"applyUnit\":\"按天\",\"endTime\":\"2019-09-19 00:00:00\",\"userId\":\"1066370498633486336\"}',
         '1175311466846683136', '市场部', '2018-11-04 08:00:00'),
        ('1175968628937826304', 'process_leave', '请假', NULL, '4', '1066370498633486336', 'zbz', '2019-09-23 11:02:24',
-        '1063705989926227968', 'itcast ', NULL,
+        '1063705989926227968', 'itxinfei ', NULL,
         '{\"duration\":\"1\",\"reason\":\"xxxxx\",\"holidayType\":\"1\",\"processName\":\"请假\",\"processKey\":\"process_leave\",\"startTime\":\"2019-09-09 00:00:00\",\"applyUnit\":\"按天\",\"endTime\":\"2019-09-10 00:00:00\",\"userId\":\"1066370498633486336\"}',
         '1175311466846683136', '市场部', '2018-11-04 08:00:00'),
        ('1175975371407335424', 'process_overtime', '加班', NULL, '2', '1066370498633486336', 'zbz', '2019-09-23 11:29:11',
@@ -1724,13 +1724,13 @@ insert into `proc_task_instance`(`process_id`, `task_id`, `task_key`, `task_name
                                  `handle_user_id`, `handle_user_name`, `handle_time`, `handle_opinion`, `handle_type`)
 values ('1175967133311934464', '1175967133987217408', 'APPLY', '提交申请', NULL, NULL, '1066370498633486336', 'zbz',
         '2019-09-23 10:56:27', '发起申请', '2'),
-       ('1175967133311934464', '1175967395195887616', NULL, NULL, NULL, NULL, '1063705989926227968', 'itcast',
+       ('1175967133311934464', '1175967395195887616', NULL, NULL, NULL, NULL, '1063705989926227968', 'itxinfei',
         '2019-09-23 10:57:30', '审批通过', '2'),
        ('1175967133311934464', '1175967897082109952', NULL, NULL, NULL, NULL, '1074238801330704384', 'a01',
         '2019-09-23 10:59:29', '通过', '2'),
        ('1175968095611101184', '1175968097951522816', 'APPLY', '提交申请', NULL, NULL, '1066370498633486336', 'zbz',
         '2019-09-23 11:00:17', '发起申请', '2'),
-       ('1175968095611101184', '1175968195020300288', NULL, NULL, NULL, NULL, '1063705989926227968', 'itcast',
+       ('1175968095611101184', '1175968195020300288', NULL, NULL, NULL, NULL, '1063705989926227968', 'itxinfei',
         '2019-09-23 11:00:40', '1', '2'),
        ('1175968095611101184', '1175968309864538112', NULL, NULL, NULL, NULL, '1071632760222810112', 'll',
         '2019-09-23 11:01:08', '1', '2'),
@@ -1746,7 +1746,7 @@ values ('1175967133311934464', '1175967133987217408', 'APPLY', '提交申请', N
         '2019-09-23 11:28:00', '发起申请', '2'),
        ('1175975371407335424', '1175975371826765824', 'APPLY', '提交申请', NULL, NULL, '1066370498633486336', 'zbz',
         '2019-09-23 11:29:11', '发起申请', '2'),
-       ('1175975371407335424', '1175975495940415488', NULL, NULL, NULL, NULL, '1063705989926227968', 'itcast',
+       ('1175975371407335424', '1175975495940415488', NULL, NULL, NULL, NULL, '1063705989926227968', 'itxinfei',
         '2019-09-23 11:29:41', '通过', '2'),
        ('1175975371407335424', '1175975592866586624', NULL, NULL, NULL, NULL, '1071632760222810112', 'll',
         '2019-09-23 11:30:04', '通过', '2');
@@ -2200,7 +2200,7 @@ insert into `ss_archive_detail`(`id`, `archive_id`, `user_id`, `username`, `time
                                 `personal_base_of_serious_illness`, `personal_proportion_of_serious_illness`,
                                 `a_person_of_great_disease`, `provident_fund_notes`, `social_security_notes`,
                                 `years_month`)
-values ('1169622053605036032', '1166213907154939904', '1063705989926227968', 'itcast', '2018-11-02', '13800000002',
+values ('1169622053605036032', '1166213907154939904', '1063705989926227968', 'itxinfei', '2018-11-02', '13800000002',
         '1234567890', '本科', '333', '12', 'test1', NULL, NULL, '123', '123', '--', NULL, '北京', '201907', '10000.00',
         '4380.00', '3060.00', '1320.00', '北京', '201907', '10000.00', '10000.00', '0.12', '10000.00', '0.12', '24.00',
         '12.00', '12.00', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,

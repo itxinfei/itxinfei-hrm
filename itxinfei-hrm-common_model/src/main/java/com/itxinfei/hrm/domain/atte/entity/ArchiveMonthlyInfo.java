@@ -13,7 +13,7 @@ import java.io.Serializable;
 import java.util.Map;
 
 /**
- * @author itcast
+ * @author itxinfei
  */
 @Entity
 @EqualsAndHashCode(callSuper = true)

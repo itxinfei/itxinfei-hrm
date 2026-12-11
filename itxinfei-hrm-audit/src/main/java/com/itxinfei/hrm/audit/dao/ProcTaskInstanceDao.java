@@ -7,7 +7,7 @@ import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import java.util.List;
 
 /**
- * @author itcast
+ * @author itxinfei
  */
 public interface ProcTaskInstanceDao extends JpaRepository<ProcTaskInstance, String>, JpaSpecificationExecutor<ProcTaskInstance> {
 	/**

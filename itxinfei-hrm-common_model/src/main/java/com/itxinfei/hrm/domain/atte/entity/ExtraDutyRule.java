@@ -14,7 +14,7 @@ import java.io.Serializable;
 /**
  * 加班规则
  *
- * @author itcast
+ * @author itxinfei
  */
 @EqualsAndHashCode(callSuper = true)
 @Entity
