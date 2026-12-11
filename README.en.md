@@ -1,4 +1,4 @@
-# SaaS-HRM (ihrm_parent)
+# SaaS-HRM (itxinfei-hrm-parent)
 
 [中文](README.md) · English
 

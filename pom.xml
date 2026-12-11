@@ -4,26 +4,26 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.ihrm</groupId>
-    <artifactId>ihrm_parent</artifactId>
+    <groupId>com.itxinfei.hrm</groupId>
+    <artifactId>itxinfei-hrm-parent</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <modules>
-        <module>ihrm_common</module>
-        <module>ihrm_common_model</module>
-        <module>ihrm_company</module>
-        <module>ihrm_system</module>
-        <module>ihrm_employee</module>
-        <module>ihrm_eureka</module>
-        <module>ihrm_gate</module>
-        <module>ihrm_social_securitys</module>
-        <module>ihrm_attendance</module>
-        <module>ihrm_audit</module>
-        <module>ihrm_salarys</module>
+        <module>itxinfei-hrm-common</module>
+        <module>itxinfei-hrm-common_model</module>
+        <module>itxinfei-hrm-company</module>
+        <module>itxinfei-hrm-system</module>
+        <module>itxinfei-hrm-employee</module>
+        <module>itxinfei-hrm-eureka</module>
+        <module>itxinfei-hrm-gate</module>
+        <module>itxinfei-hrm-social_securitys</module>
+        <module>itxinfei-hrm-attendance</module>
+        <module>itxinfei-hrm-audit</module>
+        <module>itxinfei-hrm-salarys</module>
     </modules>
 
     <packaging>pom</packaging>
-    <name>ihrm_parent</name>
+    <name>itxinfei-hrm-parent</name>
     <description>IHRM-SAAS-HRM系统</description>
 
     <parent>

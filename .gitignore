@@ -45,29 +45,29 @@ buildNumber.properties
 # https://github.com/takari/maven-wrapper#usage-without-binary-jar
 .mvn/wrapper/maven-wrapper.jar
 
-/ihrm_attendance/target
-/ihrm_common/target
-/ihrm_common_model/target
-/ihrm_company/target
-/ihrm_system/target
-/ihrm_employee/target
-/ihrm_eureka/target
-/ihrm_gate/target
-/ihrm_social_securitys/target
-/ihrm_audit/target
-/ihrm_salarys/target
+/itxinfei-hrm-attendance/target
+/itxinfei-hrm-common/target
+/itxinfei-hrm-common_model/target
+/itxinfei-hrm-company/target
+/itxinfei-hrm-system/target
+/itxinfei-hrm-employee/target
+/itxinfei-hrm-eureka/target
+/itxinfei-hrm-gate/target
+/itxinfei-hrm-social_securitys/target
+/itxinfei-hrm-audit/target
+/itxinfei-hrm-salarys/target
 
-/ihrm_common/*.iml
-/ihrm_common_model/*.iml
-/ihrm_company/*.iml
-/ihrm_system/*.iml
-/ihrm_employee/*.iml
-/ihrm_eureka/*.iml
-/ihrm_gate/*.iml
-/ihrm_social_securitys/*.iml
-/ihrm_audit/*.iml
-/ihrm_salarys/*.iml
-/ihrm_attendance/*.iml
+/itxinfei-hrm-common/*.iml
+/itxinfei-hrm-common_model/*.iml
+/itxinfei-hrm-company/*.iml
+/itxinfei-hrm-system/*.iml
+/itxinfei-hrm-employee/*.iml
+/itxinfei-hrm-eureka/*.iml
+/itxinfei-hrm-gate/*.iml
+/itxinfei-hrm-social_securitys/*.iml
+/itxinfei-hrm-audit/*.iml
+/itxinfei-hrm-salarys/*.iml
+/itxinfei-hrm-attendance/*.iml
 
 # 课程资料目录仅保留本地，不纳入版本控制
 /.Doc/
