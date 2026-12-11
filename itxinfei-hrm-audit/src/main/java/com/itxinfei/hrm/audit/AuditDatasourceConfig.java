@@ -16,7 +16,7 @@ import javax.sql.DataSource;
  * 1.activiti数据库连接池
  * 默认
  * 2.ITXINFEI_HRM业务数据库连接池
- * 明确指定 itxinfei-hrmDataSource
+ * 明确指定 itxinfeiHrmDataSource
  */
 @Configuration
 public class AuditDatasourceConfig extends AbstractProcessEngineAutoConfiguration {
@@ -30,8 +30,8 @@ public class AuditDatasourceConfig extends AbstractProcessEngineAutoConfiguratio
 
     @Bean
     @ConfigurationProperties(prefix = "spring.datasource.itxinfei-hrm")
-    @Qualifier("itxinfei-hrmDataSource")
-    public DataSource itxinfei-hrmDataSource() {
+    @Qualifier("itxinfeiHrmDataSource")
+    public DataSource itxinfeiHrmDataSource() {
         return DataSourceBuilder.create().build();
     }
 }

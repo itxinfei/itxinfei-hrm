@@ -19,8 +19,8 @@ import java.util.HashMap;
 @EnableJpaRepositories(
         //代理的dao接口所在的包
         basePackages = "com.itxinfei.hrm.audit.dao",
-        entityManagerFactoryRef = "itxinfei-hrmEntityManager",
-        transactionManagerRef = "itxinfei-hrmTransactionManager"
+        entityManagerFactoryRef = "itxinfeiHrmEntityManager",
+        transactionManagerRef = "itxinfeiHrmTransactionManager"
 )
 public class JpaRepositoriesConfig {
 
@@ -28,15 +28,15 @@ public class JpaRepositoriesConfig {
     private Environment env;
 
     @Autowired
-    @Qualifier("itxinfei-hrmDataSource")
-    private DataSource itxinfei-hrmDataSource;
+    @Qualifier("itxinfeiHrmDataSource")
+    private DataSource itxinfeiHrmDataSource;
 
     //创建entityManagerFactory工厂
     @Bean
     @Primary
-    public LocalContainerEntityManagerFactoryBean itxinfei-hrmEntityManager() {
+    public LocalContainerEntityManagerFactoryBean itxinfeiHrmEntityManager() {
         LocalContainerEntityManagerFactoryBean em = new LocalContainerEntityManagerFactoryBean();
-        em.setDataSource(itxinfei-hrmDataSource);
+        em.setDataSource(itxinfeiHrmDataSource);
         //配置扫描的实体类包
         em.setPackagesToScan(new String[]{"com.itxinfei.hrm.audit.entity", "com.itxinfei.hrm.domain.system"});
         HibernateJpaVendorAdapter vendorAdapter = new HibernateJpaVendorAdapter();
@@ -55,9 +55,9 @@ public class JpaRepositoriesConfig {
     //创建事务管理器
     @Primary
     @Bean
-    public PlatformTransactionManager itxinfei-hrmTransactionManager() {
+    public PlatformTransactionManager itxinfeiHrmTransactionManager() {
         JpaTransactionManager transactionManager = new JpaTransactionManager();
-        transactionManager.setEntityManagerFactory(itxinfei-hrmEntityManager().getObject());
+        transactionManager.setEntityManagerFactory(itxinfeiHrmEntityManager().getObject());
         return transactionManager;
     }
 }

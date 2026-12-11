@@ -1,5 +1,7 @@
 package com.itxinfei.hrm.atte.service;
 
+import com.itxinfei.hrm.domain.atte.entity.AttendanceConfig;
+
 import com.itxinfei.hrm.atte.dao.*;
 import com.itxinfei.hrm.common.utils.IdWorker;
 import org.springframework.beans.factory.annotation.Autowired;
