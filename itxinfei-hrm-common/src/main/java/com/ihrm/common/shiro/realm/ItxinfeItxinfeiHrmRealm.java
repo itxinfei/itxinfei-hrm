@@ -12,10 +12,10 @@ import org.apache.shiro.subject.PrincipalCollection;
 import java.util.Set;
 
 //公共的realm：获取安全数据，构造权限信息
-public class IhrmRealm extends AuthorizingRealm {
+public class ItxinfeiHrmRealm extends AuthorizingRealm {
 
     public void setName(String name) {
-        super.setName("ihrmRealm");
+        super.setName("itxinfei-hrmRealm");
     }
 
     //授权方法

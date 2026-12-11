@@ -2,7 +2,7 @@
 spring:
   #1.应用配置
   application:
-    name: ihrm-audit #指定服务名
+    name: itxinfei-hrm-audit #指定服务名
   #2.数据库连接池
   datasource:
     act:
@@ -10,8 +10,8 @@ spring:
       username: root
       password: 111111
       driver-class-name: com.mysql.jdbc.Driver
-    ihrm:
-      jdbc-url: jdbc:mysql://localhost:3306/ihrm?useUnicode=true&characterEncoding=utf8&serverTimezone=GMT
+    itxinfei-hrm:
+      jdbc-url: jdbc:mysql://localhost:3306/itxinfei-hrm?useUnicode=true&characterEncoding=utf8&serverTimezone=GMT
       username: root
       password: 111111
       driver-class-name: com.mysql.jdbc.Driver

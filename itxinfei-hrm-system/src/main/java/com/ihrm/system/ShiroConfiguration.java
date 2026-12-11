@@ -1,6 +1,6 @@
 package com.itxinfei.hrm.system;
 
-import com.itxinfei.hrm.common.shiro.realm.IhrmRealm;
+import com.itxinfei.hrm.common.shiro.realm.ItxinfeiHrmRealm;
 import com.itxinfei.hrm.common.shiro.session.CustomSessionManager;
 import com.itxinfei.hrm.system.shiro.realm.UserRealm;
 import org.apache.shiro.mgt.SecurityManager;
@@ -30,13 +30,13 @@ public class ShiroConfiguration {
 
     //1.创建realm
     @Bean
-    public IhrmRealm getRealm() {
+    public ItxinfeiHrmRealm getRealm() {
         return new UserRealm();
     }
 
     //2.创建安全管理器
     @Bean
-    public SecurityManager getSecurityManager(IhrmRealm realm) {
+    public SecurityManager getSecurityManager(ItxinfeiHrmRealm realm) {
         DefaultWebSecurityManager securityManager = new DefaultWebSecurityManager();
         securityManager.setRealm(realm);
 

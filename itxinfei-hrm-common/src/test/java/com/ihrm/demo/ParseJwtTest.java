@@ -10,7 +10,7 @@ public class ParseJwtTest {
      */
     public static void main(String[] args) {
         String token = "eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI4OCIsInN1YiI6IuWwj-eZvSIsImlhdCI6MTU0MzMwODM1NiwiY29tcGFueUlkIjoiMTIzNDU2IiwiY29tcGFueU5hbWUiOiLmsZ_oi4_kvKDmmbrmkq3lrqLmlZnogrLogqHku73mnInpmZDlhazlj7gifQ.lacFfiWnBkbCQuHIwsB-S7gRkXxesTx8GOhhtIjALLI";
-        Claims claims = Jwts.parser().setSigningKey("ihrm").parseClaimsJws(token).getBody();
+        Claims claims = Jwts.parser().setSigningKey("itxinfei-hrm").parseClaimsJws(token).getBody();
 
         //私有数据存放在claims
         System.out.println(claims.getId());

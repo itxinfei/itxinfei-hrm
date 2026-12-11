@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RequestParam;
  * 声明接口，通过feign调用其他微服务
  */
 //声明调用的微服务名称
-@FeignClient("ihrm-company")
+@FeignClient("itxinfei-hrm-company")
 public interface DepartmentFeignClient {
 
     /**

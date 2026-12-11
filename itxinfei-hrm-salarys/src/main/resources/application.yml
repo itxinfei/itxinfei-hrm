@@ -2,7 +2,7 @@
 spring:
   #1.应用配置
   application:
-    name: ihrm-salarys #指定服务名
+    name: itxinfei-hrm-salarys #指定服务名
   #3.JPA
   jpa:
     database: MySQL
@@ -11,7 +11,7 @@ spring:
   #2.数据库连接池
   datasource:
     driver-class-name: com.mysql.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/ihrm?useUnicode=true&characterEncoding=utf8
+    url: jdbc:mysql://localhost:3306/itxinfei-hrm?useUnicode=true&characterEncoding=utf8
     username: root
     password: 111111
     hikari:

@@ -1,6 +1,6 @@
 package com.itxinfei.hrm.employee;
 
-import com.itxinfei.hrm.common.shiro.realm.IhrmRealm;
+import com.itxinfei.hrm.common.shiro.realm.ItxinfeiHrmRealm;
 import com.itxinfei.hrm.common.shiro.session.CustomSessionManager;
 import org.apache.shiro.mgt.SecurityManager;
 import org.apache.shiro.spring.security.interceptor.AuthorizationAttributeSourceAdvisor;
@@ -28,8 +28,8 @@ public class ShiroConfiguration {
 
     //配置自定义的Realm
     @Bean
-    public IhrmRealm getRealm() {
-        return new IhrmRealm();
+    public ItxinfeiHrmRealm getRealm() {
+        return new ItxinfeiHrmRealm();
     }
 
     //配置安全管理器

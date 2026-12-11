@@ -14,7 +14,7 @@ public class QiniuUploadUtil {
 
     private static final String accessKey = "COuoDRVa7JLsuurzIvQSI_pEDceHDw3yGfJEmvwv";
     private static final String secretKey = "3RWpTjB5Jxg3QosUFr4mxbHXJ5JR2m6AHQqYsSlr";
-    private static final String bucket = "ihrm-bucket";
+    private static final String bucket = "itxinfei-hrm-bucket";
     private static final String prix = "http://pkbivgfrm.bkt.clouddn.com/";
     private UploadManager manager;
 

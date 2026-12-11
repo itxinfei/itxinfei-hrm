@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestMethod;
 
 
 //声明调用的微服务名称
-@FeignClient("ihrm-social-securitys")
+@FeignClient("itxinfei-hrm-social-securitys")
 public interface SocialSecurityFeignClient {
 
     /**

@@ -14,7 +14,7 @@ public class CreateJwtTest {
     public static void main(String[] args) {
         JwtBuilder jwtBuilder = Jwts.builder().setId("88").setSubject("小白")
                 .setIssuedAt(new Date())
-                .signWith(SignatureAlgorithm.HS256, "ihrm")
+                .signWith(SignatureAlgorithm.HS256, "itxinfei-hrm")
                 .claim("companyId", "123456")
                 .claim("companyName", "心飞");
         String token = jwtBuilder.compact();

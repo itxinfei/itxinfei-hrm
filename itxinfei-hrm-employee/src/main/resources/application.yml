@@ -11,10 +11,10 @@ server:
   port: 9003
 spring:
   application:
-    name: ihrm-employee #指定服务名
+    name: itxinfei-hrm-employee #指定服务名
   datasource:
     driver-class-name: com.mysql.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/ihrm?useUnicode=true&characterEncoding=utf8
+    url: jdbc:mysql://localhost:3306/itxinfei-hrm?useUnicode=true&characterEncoding=utf8
     username: root
     password: 111111
     hikari:

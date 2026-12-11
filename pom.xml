@@ -24,7 +24,7 @@
 
     <packaging>pom</packaging>
     <name>itxinfei-hrm-parent</name>
-    <description>IHRM-SAAS-HRM系统</description>
+    <description>ITXINFEI_HRM-SAAS-HRM系统</description>
 
     <parent>
         <groupId>org.springframework.boot</groupId>

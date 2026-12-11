@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestMethod;
 
 
 //声明调用的微服务名称
-@FeignClient("ihrm-attendance")
+@FeignClient("itxinfei-hrm-attendance")
 public interface AttendanceFeignClient {
     /**
      * 调用考勤模块的归档明细

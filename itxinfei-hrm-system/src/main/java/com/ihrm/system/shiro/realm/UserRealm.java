@@ -1,6 +1,6 @@
 package com.itxinfei.hrm.system.shiro.realm;
 
-import com.itxinfei.hrm.common.shiro.realm.IhrmRealm;
+import com.itxinfei.hrm.common.shiro.realm.ItxinfeiHrmRealm;
 import com.itxinfei.hrm.domain.system.Permission;
 import com.itxinfei.hrm.domain.system.User;
 import com.itxinfei.hrm.domain.system.response.ProfileResult;
@@ -14,7 +14,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class UserRealm extends IhrmRealm {
+public class UserRealm extends ItxinfeiHrmRealm {
 
     @Autowired
     private UserService userService;
